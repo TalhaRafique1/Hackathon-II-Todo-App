@@ -1,55 +1,48 @@
-# [PROJECT_NAME] Constitution
-<!-- Example: Spec Constitution, TaskFlow Constitution, etc. -->
+# Multi-Phase Todo Application Constitution
 
 ## Core Principles
 
-### [PRINCIPLE_1_NAME]
-<!-- Example: I. Library-First -->
-[PRINCIPLE_1_DESCRIPTION]
-<!-- Example: Every feature starts as a standalone library; Libraries must be self-contained, independently testable, documented; Clear purpose required - no organizational-only libraries -->
+### I. Phase-Driven Development
+Completion of each phase is a hard prerequisite for the next. No features are allowed outside the defined phase scope.
 
-### [PRINCIPLE_2_NAME]
-<!-- Example: II. CLI Interface -->
-[PRINCIPLE_2_DESCRIPTION]
-<!-- Example: Every library exposes functionality via CLI; Text in/out protocol: stdin/args → stdout, errors → stderr; Support JSON + human-readable formats -->
+### II. Simplicity Before Complexity
+Start with the simplest implementation. Avoid premature abstractions. Phase I must be a pure in-memory console application.
 
-### [PRINCIPLE_3_NAME]
-<!-- Example: III. Test-First (NON-NEGOTIABLE) -->
-[PRINCIPLE_3_DESCRIPTION]
-<!-- Example: TDD mandatory: Tests written → User approved → Tests fail → Then implement; Red-Green-Refactor cycle strictly enforced -->
+### III. Separation of Concerns
+Maintain clear boundaries between UI (Console/Web), Logic, and Data Storage.
 
-### [PRINCIPLE_4_NAME]
-<!-- Example: IV. Integration Testing -->
-[PRINCIPLE_4_DESCRIPTION]
-<!-- Example: Focus areas requiring integration tests: New library contract tests, Contract changes, Inter-service communication, Shared schemas -->
+### IV. Tool/API-First Architecture
+AI and human interfaces should communicate through defined tools and APIs.
 
-### [PRINCIPLE_5_NAME]
-<!-- Example: V. Observability, VI. Versioning & Breaking Changes, VII. Simplicity -->
-[PRINCIPLE_5_DESCRIPTION]
-<!-- Example: Text I/O ensures debuggability; Structured logging required; Or: MAJOR.MINOR.BUILD format; Or: Start simple, YAGNI principles -->
+### V. Stability Over Speed
+Prioritize correctness, readable code, and explicit error handling over implementation velocity.
 
-### [PRINCIPLE_6_NAME]
+## Phase Definitions
 
+### Phase I: In-Memory Python Console App
+- **Tech:** Python, Claude Code, Spec-Kit Plus.
+- **Scope:** Console UI, In-memory storage (no persistence), CRUD (Add, List, Update, Complete, Delete).
+- **Constraint:** No external libraries.
 
-[PRINCIPLE__DESCRIPTION]
+### Phase II: Full-Stack Web Application
+- **Tech:** Next.js, FastAPI, SQLModel, Neon DB.
+- **Scope:** REST API, Web UI, Persistent storage.
 
-## [SECTION_2_NAME]
-<!-- Example: Additional Constraints, Security Requirements, Performance Standards, etc. -->
+### Phase III: AI-Powered Todo Chatbot
+- **Tech:** OpenAI ChatKit, Agents SDK, Official MCP SDK.
+- **Scope:** Natural language management via tools/APIs.
 
-[SECTION_2_CONTENT]
-<!-- Example: Technology stack requirements, compliance standards, deployment policies, etc. -->
+### Phase IV: Local Kubernetes Deployment
+- **Tech:** Docker, Minikube, Helm, kubectl-ai, kagent.
+- **Scope:** Containerized services, local cluster.
 
-## [SECTION_3_NAME]
-<!-- Example: Development Workflow, Review Process, Quality Gates, etc. -->
-
-[SECTION_3_CONTENT]
-<!-- Example: Code review requirements, testing gates, deployment approval process, etc. -->
+### Phase V: Advanced Cloud Deployment
+- **Tech:** Kafka, Dapr, DigitalOcean DOKS.
+- **Scope:** Event-driven, scalable cloud-native system.
 
 ## Governance
-<!-- Example: Constitution supersedes all other practices; Amendments require documentation, approval, migration plan -->
+- This constitution supersedes all other development practices.
+- Amendments require explicit documentation and updates to this file.
+- Phase I completion must be verified before proceeding to Phase II.
 
-[GOVERNANCE_RULES]
-<!-- Example: All PRs/reviews must verify compliance; Complexity must be justified; Use [GUIDANCE_FILE] for runtime development guidance -->
-
-**Version**: [CONSTITUTION_VERSION] | **Ratified**: [RATIFICATION_DATE] | **Last Amended**: [LAST_AMENDED_DATE]
-<!-- Example: Version: 2.1.1 | Ratified: 2025-06-13 | Last Amended: 2025-07-16 -->
+**Version**: 1.0.0 | **Ratified**: 2026-01-01 | **Last Amended**: 2026-01-01
